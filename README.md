@@ -1,16 +1,34 @@
-## Hi there 👋
+# 👋 Hi, I'm Feddis Nyadzua
 
-<!--
-**Fnyadzua/Fnyadzua** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛡️ Cybersecurity Professional | Full Stack Developer | Network Specialist
 
-Here are some ideas to get you started:
+### 📚 Current Coursework & Certifications
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Course/Certification | Status | Issuer |
+|---------------------|--------|-------|
+| CompTIA Security+ | In Progress | CompTIA |
+| Cybersecurity Program | Graduating Soon | Moringa School |
+| Ethical Hacker | In Progress | Cisco Networking Academy |
+| JavaScript Essentials (JSE) | ✅ Completed | Cisco |
+| DevNet Associate | ✅ Completed | Cisco |
+| PCAP Python | ✅ Completed | Cisco |
+| Linux Unhatched | ✅ Completed | Cisco |
+
+### 🛠️ Technical Skills
+
+- **Languages**: Python, JavaScript, Bash/Shell, HTML/CSS
+- **Security Tools**: Cisco Packet Tracer, Nmap, Wireshark, Kali Linux
+- **Networking**: TCP/IP, VLANs, Firewalls, Routing & Switching
+
+### 🔗 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/feddis-nyadzua-34245a12a/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1e3c72?style=for-the-badge&logo=google-chrome&logoColor=white)](https://feddis-portfolio.netlify.app)
+
+### 📊 GitHub Stats
+
+![Feddis's GitHub stats](https://github-readme-stats.vercel.app/api?username=Fnyadzua&show_icons=true&theme=dark)
+
+---
+
+*"Securing systems, one vulnerability at a time"*
