@@ -32,3 +32,21 @@
 ---
 
 *"Securing systems, one vulnerability at a time"*
+### 🎮 TryHackMe Progress
+
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/YourUsername)
+
+| Room/Module | Status | Completed |
+|-------------|--------|-----------|
+| [Pre Security](https://tryhackme.com/path/outline/presecurity) | ✅ Completed | [Date] |
+| [Introduction to Cyber Security](https://tryhackme.com/path/outline/introductiontocybersecurity) | 🔄 In Progress | - |
+| [Network Fundamentals](https://tryhackme.com/module/network-fundamentals) | 🔄 In Progress | - |
+| [How The Web Works](https://tryhackme.com/module/how-the-web-works) | ⏳ Planned | - |
+
+**My TryHackMe Stats:**
+- 🏆 Rank: [Your Rank]
+- 🔥 Streak: [X] days
+- 🎯 Completed Rooms: [X]
+- ⭐ Badges Earned: [X]
+
+[🔗 View My TryHackMe Profile](https://tryhackme.com/p/YourUsername)
