@@ -1,6 +1,8 @@
 # 👋 Hi, I'm Feddis Nyadzua
 
 ## 🛡️ Cybersecurity Professional | Full Stack Developer | Network Specialist
+### 🌐 My Portfolio
+[![Portfolio](https://img.shields.io/badge/Portfolio-00d4ff?style=for-the-badge&logo=google-chrome&logoColor=white)](https://coruscating-cocada-9223a8.netlify.app/)
 
 ### 📚 Current Coursework & Certifications
 
